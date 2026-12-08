@@ -618,6 +618,7 @@ class $modify(MySecretRewardsLayer, SecretRewardsLayer) {
 };
 
 ADD_TAG("gd/UIOptionsLayer");
+#if defined(GEODE_IS_MACOS) || defined(GEODE_IS_ANDROID)
 class $modify(MyUIOptionsLayer, UIOptionsLayer) {
 	bool init(bool p0) {
 		if (!UIOptionsLayer::init(p0)) return false;
@@ -641,6 +642,7 @@ class $modify(MyUIOptionsLayer, UIOptionsLayer) {
 		return true;
 	}
 };
+#endif
 
 ADD_TAG("gd/UIPOptionsLayer");
 class $modify(MyUIPOptionsLayer, UIPOptionsLayer) {
